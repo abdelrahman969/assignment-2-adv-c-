@@ -1,0 +1,14 @@
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\bin\Debug\net9.0\assignment 2 adv c#.exe
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\bin\Debug\net9.0\assignment 2 adv c#.deps.json
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\bin\Debug\net9.0\assignment 2 adv c#.runtimeconfig.json
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\bin\Debug\net9.0\assignment 2 adv c#.dll
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\bin\Debug\net9.0\assignment 2 adv c#.pdb
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\obj\Debug\net9.0\assignment 2 adv c#.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\obj\Debug\net9.0\assignment 2 adv c#.AssemblyInfoInputs.cache
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\obj\Debug\net9.0\assignment 2 adv c#.AssemblyInfo.cs
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\obj\Debug\net9.0\assignment 2 adv c#.csproj.CoreCompileInputs.cache
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\obj\Debug\net9.0\assignment 2 adv c#.dll
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\obj\Debug\net9.0\refint\assignment 2 adv c#.dll
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\obj\Debug\net9.0\assignment 2 adv c#.pdb
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\obj\Debug\net9.0\assignment 2 adv c#.genruntimeconfig.cache
+C:\Users\abody\OneDrive\Desktop\assignment 2 adv c#\assignment 2 adv c#\obj\Debug\net9.0\ref\assignment 2 adv c#.dll
